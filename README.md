@@ -55,13 +55,17 @@ The interface will be accessible at:
 ```text
 http://localhost:8080
 ```
+<img width="448" height="471" alt="Screenshot 2026-12-07 at 14 48 57" src="https://github.com/user-attachments/assets/3a8a60d8-9468-412d-b00b-2de97e653e0b" />
 
 ### 3. Using the Interface
 
 1. **Upload Dataset**: Drag and drop or browse to select any `.csv` file.
 2. **Enter Question**: Input your natural language question regarding the table (e.g., *"Which country won the most medals?"*).
 3. **Run Experiment**: Click **Run Experiment** to send the task to the model backend.
-4. **Inspect Step-by-Step Reasoning**:
+<img width="1163" height="855" alt="Screenshot 2026-12-07 at 14 46 09" src="https://github.com/user-attachments/assets/e4c67329-6340-455c-bbce-627bb67820c2" />
+
+4.  **Inspect Step-by-Step Reasoning**:
    - **Action List**: Click through individual reasoning steps (e.g., `select_row`, `select_column`, `group_by`, `sort_by`, `end`).
    - **Step Details & Metadata**: View candidate actions generated during sampling, vote counts, and the selected winning action.
    - **Transformed Tables**: Inspect the state of the table at each step with built-in table pagination.
+<img width="1125" height="921" alt="Screenshot 2026-12-07 at 14 46 27" src="https://github.com/user-attachments/assets/fe630038-e594-42a5-b86e-cdb4af64c5a7" />
